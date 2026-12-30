@@ -12,4 +12,4 @@ Researching **Vision-Language-Action (VLA) Models**, **Robot Manipulation**, and
 
 **Core Stack:** `Python` · `PyTorch` · `Transformers` · `LeRobot` · `PEFT/LoRA` · `Flow Matching` · `MuJoCo / LIBERO / SimplerEnv` · `Multi-GPU / DGX`
 
-📫 **Contact:** [kgb000904@gm.gist.ac.kr](mailto:kgb000904@gm.gist.ac.kr) · [LinkedIn](https://kr.linkedin.com/in/gyungbo-kim-8a101b228) · [OpenReview](https://openreview.net/profile?id=~Gyungbo_Kim1)
+📫 **Contact:** [kgb000904@gm.gist.ac.kr](mailto:kgb000904@gm.gist.ac.kr) · [OpenReview](https://openreview.net/profile?id=~Gyungbo_Kim1)
