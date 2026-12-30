@@ -8,7 +8,7 @@ Researching **Vision-Language-Action (VLA) Models**, **Robot Manipulation**, and
 - 🏆 **1st / 117 Teams** — *ORAK Game Agent Challenge* (SLM ≤ 8B Track, KRAFTON · Mar. 2026)
 - 🥈 **2nd Place** — *NeurIPS 2025 PokeAgent Challenge* (Gen 1 OU) & Co-author at **NeurIPS 2026 (E&D Track)**
 - 📄 **1st Author** — *ICML 2026 Workshop (AgenticUQ)* on Risk-Controlled Commitment in LLM Agents
-- 🦾 **Co-author** — *Humanoid Visual-Tactile-Action Dataset* ([arXiv:2510.25725](https://arxiv.org/abs/2510.25725)) · **MIT CSAIL** Collaborative Visit (May 2026) · **NRF Master's Research Grant** (2025)
+- 🦾 **Co-author** — *IROS 2025 Workshop on Robotic Fine Manipulation (Oral)* ([arXiv:2510.25725](https://arxiv.org/abs/2510.25725)) · **MIT CSAIL** Collaborative Visit (May 2026) · **NRF Master's Research Grant** (2025)
 
 **Core Stack:** `Python` · `PyTorch` · `Transformers` · `LeRobot` · `PEFT/LoRA` · `Flow Matching` · `MuJoCo / LIBERO / SimplerEnv` · `Multi-GPU / DGX`
 
