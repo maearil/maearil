@@ -1,10 +1,10 @@
 ### Hi, I'm Gyungbo Kim (김경보) 👋
 
-**M.S. Candidate in Artificial Intelligence @ GIST (CILab)** · Graduating Feb. 2027  
+**M.S. Candidate in Artificial Intelligence @ GIST (CILab)** · Graduating Feb. 2027
 Researching **Vision-Language-Action (VLA) Models**, **Robot Manipulation**, and **Autonomous Decision-Making Agents (RL / SLM)**.
 
 - 🌐 **Homepage & CV:** [maearil.github.io](https://maearil.github.io)
-- 🤖 **M.S. Thesis (Defended Dec. 2026):** *Demonstration Resampling for Vision-Language-Action Models* — Zero-rollout, zero-inference-overhead **Pre-Close Sampling** lifting LangGap-45 from 49.0% → 75.3% (83.3% combined) across π₀.₅, π₀, SmolVLA, and OpenVLA-OFT.
+- 🤖 **M.S. Thesis (Defended Dec. 2026):** *Demonstration Resampling for Vision-Language-Action Models* — Zero-overhead demonstration resampling for instruction-following VLA policies across π₀.₅, π₀, SmolVLA, and OpenVLA-OFT ([Overview](https://maearil.github.io/pre-close-vla/)).
 - 🏆 **1st / 117 Teams** — *ORAK Game Agent Challenge* (SLM ≤ 8B Track, KRAFTON · Mar. 2026)
 - 🥈 **2nd Place** — *NeurIPS 2025 PokeAgent Challenge* (Gen 1 OU) & Co-author at **NeurIPS 2026 (E&D Track)**
 - 📄 **1st Author** — *ICML 2026 Workshop (AgenticUQ)* on Risk-Controlled Commitment in LLM Agents
